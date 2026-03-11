@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" id="icon" href="/assets/img/salyte.jpg" />
+    <link rel="stylesheet" href="/assets/css/app.css?v=3" />
+    <script src="/assets/js/anym.js?v=3"></script>
+    <!-- Ad auto-tag script removed -->
+    <title>Classroom</title>
+    <style>
+      .spinner {
+        width: 60px;
+        height: 60px;
+        border: 8px solid #fff;
+        border-bottom-color: transparent;
+        border-radius: 50%;
+        display: inline-block;
+        box-sizing: border-box;
+        animation: rotation 1s linear infinite;
+      }
+
+      @keyframes rotation {
+        0% {
+          transform: rotate(0);
+        }
+
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+    <script>
+      (function () {
+        let isTop = false;
+        try {
+          isTop = window.self === window.top;
+        } catch {
+          isTop = false;
+        }
+
+        if (!isTop) return;
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag =
+          window.gtag ||
+          function () {
+            dataLayer.push(arguments);
+          };
+
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-6YEQ7Q0XRC';
+        document.head.appendChild(tag);
+
+        gtag('js', new Date());
+        gtag('config', 'G-6YEQ7Q0XRC');
+      })();
+    </script>
+    <script src="/assets/js/param.js?v=3"></script>
+</head>
+
+  <body>
+    <br />
+    <div
+      class="themesExcluded"
+      style="justify-content: center; align-items: center; display: flex; height: 50vh"
+    >
+      <br /><span class="spinner"></span>
+    </div>
+    <script src="/assets/js/themes.js?v=3"></script>
+    <script>
+      var nav = document.querySelectorAll('nav');
+      nav.forEach(function (e) {
+        ((e.style.transition = '1s'),
+          (e.style.backgroundColor = 'rgba(255, 251, 0, 0)'),
+          (e.style.border = '1px solid transparent'),
+          (e.style.boxShadow = '0 0 8px transparent'),
+          (e.style.opacity = '100%'));
+      });
+    </script>
+    <script src="/wk/wk2.js?v=3"></script>
+    <script src="/wk/wk3.js?v=3"></script>
+    <script src="/assets/js/main.js?v=3"></script>
+  </body>
+</html>
